@@ -64,10 +64,9 @@ I'm a Data Engineer in Bengaluru with 4+ years of experience building scalable d
 - **Dragcon**, Co-CEO (2018 to 2021)
 - **Lovely Professional University**, B.Tech in Computer Science Engineering (2017 to 2021)
 
-### GitHub stats
+### GitHub streak
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=harshit-shukla-1&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats">
   <img height="160" src="https://streak-stats.demolab.com/?user=harshit-shukla-1&hide_border=true&theme=transparent" alt="GitHub streak">
 </p>
 
